@@ -5,7 +5,6 @@ def build_context(chunks):
 
     for (_, text) in enumerate(chunks):
         chunks_lines.append(text)
-        print(f"Context: {text}")
 
     # for chunk in chunks:
         # chunks_lines.append(chunk[1])
