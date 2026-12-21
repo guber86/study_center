@@ -1,6 +1,7 @@
 from pathlib import Path
 
-SOURCE_PATH = Path(__file__).parent / "source" / "source.txt"
+
+SOURCE_PATH = Path(__file__).parent / "team_1_rag" / "source" / "source.txt"
 
 
 def load_text():
